@@ -1,0 +1,107 @@
+{
+  "categories": {
+    "beverages": {
+      "average_carbon": 0.85,
+      "average_plastic": 25,
+      "sustainability_index": 45,
+      "common_packaging": ["plastic", "glass", "metal"]
+    },
+    "snacks": {
+      "average_carbon": 1.2,
+      "average_plastic": 15,
+      "sustainability_index": 50,
+      "common_packaging": ["plastic", "cardboard"]
+    },
+    "dairy": {
+      "average_carbon": 2.5,
+      "average_plastic": 8,
+      "sustainability_index": 55,
+      "common_packaging": ["plastic", "cardboard"]
+    },
+    "packaged_food": {
+      "average_carbon": 1.8,
+      "average_plastic": 22,
+      "sustainability_index": 48,
+      "common_packaging": ["plastic", "cardboard", "metal"]
+    },
+    "fruits_vegetables": {
+      "average_carbon": 0.4,
+      "average_plastic": 5,
+      "sustainability_index": 80,
+      "common_packaging": ["none", "cardboard"]
+    },
+    "meat": {
+      "average_carbon": 8.5,
+      "average_plastic": 10,
+      "sustainability_index": 25,
+      "common_packaging": ["plastic", "foam"]
+    },
+    "grains": {
+      "average_carbon": 1.5,
+      "average_plastic": 12,
+      "sustainability_index": 65,
+      "common_packaging": ["cardboard", "plastic"]
+    },
+    "frozen": {
+      "average_carbon": 3.2,
+      "average_plastic": 18,
+      "sustainability_index": 40,
+      "common_packaging": ["cardboard", "plastic"]
+    },
+    "condiments": {
+      "average_carbon": 1.8,
+      "average_plastic": 200,
+      "sustainability_index": 48,
+      "common_packaging": ["glass", "plastic"]
+    },
+    "other": {
+      "average_carbon": 2.0,
+      "average_plastic": 20,
+      "sustainability_index": 50,
+      "common_packaging": ["plastic", "cardboard"]
+    }
+  },
+  "packaging_impact": {
+    "none": {
+      "score": 100,
+      "recyclable": true,
+      "description": "No packaging"
+    },
+    "cardboard": {
+      "score": 85,
+      "recyclable": true,
+      "description": "Cardboard packaging"
+    },
+    "glass": {
+      "score": 75,
+      "recyclable": true,
+      "description": "Glass container"
+    },
+    "metal": {
+      "score": 70,
+      "recyclable": true,
+      "description": "Metal container/can"
+    },
+    "plastic": {
+      "score": 50,
+      "recyclable": true,
+      "description": "Plastic packaging (recyclable)"
+    },
+    "plastic_non_recyclable": {
+      "score": 25,
+      "recyclable": false,
+      "description": "Plastic packaging (non-recyclable)"
+    },
+    "foam": {
+      "score": 15,
+      "recyclable": false,
+      "description": "Polystyrene foam"
+    }
+  },
+  "carbon_equivalents": {
+    "car_km": 0.21,
+    "phone_charge": 0.008,
+    "tree_day": 0.022,
+    "flight_hour": 90
+  }
+}

@@ -1,0 +1,5464 @@
+{
+  "products": [
+    {
+      "barcode": "5000159484695",
+      "name": "Coca-Cola Classic",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.17,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7622210449283",
+      "name": "Oreo Original Cookies",
+      "brand": "Oreo",
+      "category": "biscuits",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000000996",
+      "name": "Coca-Cola Zero Sugar",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333931",
+      "name": "Haribo Goldbears",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620422003",
+      "name": "Nutella Hazelnut Spread",
+      "brand": "Ferrero",
+      "category": "spreads",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "8000500310427",
+      "name": "Kellogg's Corn Flakes",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000112546414",
+      "name": "Walkers Crisps Original",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8076809513753",
+      "name": "Barilla Spaghetti No.5",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "3228857000166",
+      "name": "Danone Activia Yogurt",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.65,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159407236",
+      "name": "Fanta Orange",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4015000962162",
+      "name": "Red Bull Energy Drink",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000131805",
+      "name": "Sprite Lemon",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.17,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626844",
+      "name": "Nestl\u00c3\u00a9 Crunch Bar",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159475907",
+      "name": "Evian Mineral Water",
+      "brand": "Evian",
+      "category": "beverages",
+      "carbon_footprint": 0.08,
+      "plastic_impact": 0,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620421006",
+      "name": "Nutella & Go",
+      "brand": "Ferrero",
+      "category": "snacks",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001505005592",
+      "name": "Lindt Excellence Dark Chocolate",
+      "brand": "Lindt",
+      "category": "confectionery",
+      "carbon_footprint": 0.85,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159460439",
+      "name": "Schweppes Lemonade",
+      "brand": "Schweppes",
+      "category": "beverages",
+      "carbon_footprint": 0.19,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4002359001234",
+      "name": "Knorr Chicken Soup",
+      "brand": "Knorr",
+      "category": "soups",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5449000014535",
+      "name": "Powerade Mountain Berry",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7622210100221",
+      "name": "Milka Chocolate Bar",
+      "brand": "Milka",
+      "category": "confectionery",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000214911",
+      "name": "Fanta Orange 500ml",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000054057",
+      "name": "Coca-Cola Cherry",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.17,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000010007",
+      "name": "Sprite Zero",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112545707",
+      "name": "Walkers Crisps Cheese & Onion",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112545708",
+      "name": "Walkers Crisps Salt & Vinegar",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001841002238",
+      "name": "Heinz Tomato Ketchup",
+      "brand": "Heinz",
+      "category": "sauces",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 15,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "3017620425004",
+      "name": "Nutella Biscuits",
+      "brand": "Ferrero",
+      "category": "biscuits",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000000439",
+      "name": "Minute Maid Orange Juice",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000010021",
+      "name": "Costa Coffee Latte",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "4015706407026",
+      "name": "Ritter Sport Dark Chocolate",
+      "brand": "Ritter Sport",
+      "category": "confectionery",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034912749",
+      "name": "Nescaf\u00c3\u00a9 Gold Instant Coffee",
+      "brand": "Nescaf\u00c3\u00a9",
+      "category": "beverages",
+      "carbon_footprint": 0.85,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000159464697",
+      "name": "Costa Coffee Classic",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "8001841101108",
+      "name": "Heinz Baked Beans",
+      "brand": "Heinz",
+      "category": "canned_food",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 0,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "3017620422504",
+      "name": "Ferrero Rocher",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000010014",
+      "name": "Costa Coffee Car\u00e7\u0161\u201e\u00e6\u0153\u20ac\u00e5\u00a4\u00a7",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "7622210449284",
+      "name": "Oreo Chocolate Sandwich",
+      "brand": "Oreo",
+      "category": "biscuits",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131806",
+      "name": "Sprite Lime",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.17,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000000997",
+      "name": "Coca-Cola Vanilla",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.17,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000211811",
+      "name": "Coca-Cola Zero Cherry",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112637921",
+      "name": "Walkers Monster Munch",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000211828",
+      "name": "Fanta Grape",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620423000",
+      "name": "Nutella Spread 750g",
+      "brand": "Ferrero",
+      "category": "spreads",
+      "carbon_footprint": 0.75,
+      "plastic_impact": 20,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5449000131812",
+      "name": "Coca-Cola Caffeine Free",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.17,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131829",
+      "name": "Sprite Tropical",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.17,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546415",
+      "name": "Walkers French Fries",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333932",
+      "name": "Haribo Starmix",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000011004",
+      "name": "Aquarius Lemon",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131836",
+      "name": "Fanta Lemon",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131843",
+      "name": "Sprite Zero Cherry",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131850",
+      "name": "Coca-Cola Energy",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000131867",
+      "name": "Coca-Cola Energy Zero",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000159484696",
+      "name": "Coca-Cola Classic 1L",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 35,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159484697",
+      "name": "Coca-Cola Classic 500ml",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.15,
+      "plastic_impact": 18,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159484698",
+      "name": "Coca-Cola Classic 330ml",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000000998",
+      "name": "Coca-Cola Zero 1L",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.2,
+      "plastic_impact": 35,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000000999",
+      "name": "Coca-Cola Zero 500ml",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.14,
+      "plastic_impact": 18,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131874",
+      "name": "Sprite 1L",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.2,
+      "plastic_impact": 35,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131881",
+      "name": "Sprite 500ml",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.14,
+      "plastic_impact": 18,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159407237",
+      "name": "Fanta Orange 1L",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 35,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159407238",
+      "name": "Fanta Orange 500ml",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.15,
+      "plastic_impact": 18,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001841002239",
+      "name": "Heinz Tomato Ketchup 400g",
+      "brand": "Heinz",
+      "category": "sauces",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 18,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "8001841002240",
+      "name": "Heinz BBQ Sauce",
+      "brand": "Heinz",
+      "category": "sauces",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 15,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "3017620422505",
+      "name": "Ferrero Rocher 24pk",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.82,
+      "plastic_impact": 18,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620423001",
+      "name": "Tic Tac Fresh",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 2,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620423506",
+      "name": "Tic Tac Orange",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 2,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333933",
+      "name": "Haribo Sour",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333934",
+      "name": "Haribo Colleagues",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333935",
+      "name": "Haribo Happy Cola",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626845",
+      "name": "Nestl\u00c3\u00a9 Kit Kat",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626846",
+      "name": "Nestl\u00c3\u00a9 Smarties",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626847",
+      "name": "Nestl\u00c3\u00a9 Aero",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001505005593",
+      "name": "Lindt Milk Chocolate",
+      "brand": "Lindt",
+      "category": "confectionery",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001505005594",
+      "name": "Lindt White Chocolate",
+      "brand": "Lindt",
+      "category": "confectionery",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001505005595",
+      "name": "Lindt Hazelnut",
+      "brand": "Lindt",
+      "category": "confectionery",
+      "carbon_footprint": 0.82,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7622210100222",
+      "name": "Milka Oreo Chocolate",
+      "brand": "Milka",
+      "category": "confectionery",
+      "carbon_footprint": 0.65,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7622210100223",
+      "name": "Milka Lu Release",
+      "brand": "Milka",
+      "category": "confectionery",
+      "carbon_footprint": 0.62,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8076809513754",
+      "name": "Barilla Penne",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8076809513755",
+      "name": "Barilla Fusilli",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8076809513756",
+      "name": "Barilla Farfalle",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8076809513757",
+      "name": "Barilla Rigatoni",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310428",
+      "name": "Kellogg's Special K",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310429",
+      "name": "Kellogg's Frosties",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310430",
+      "name": "Kellogg's Rice Krispies",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310431",
+      "name": "Kellogg's Coco Pops",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310432",
+      "name": "Kellogg's Crunchy Nut",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "3228857000167",
+      "name": "Danone Fruit Yogurt",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.62,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3228857000168",
+      "name": "Danone Greek Yogurt",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3228857000169",
+      "name": "Danone Oykos",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.65,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4002359001235",
+      "name": "Knorr Vegetable Soup",
+      "brand": "Knorr",
+      "category": "soups",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "4002359001236",
+      "name": "Knorr Tomato Soup",
+      "brand": "Knorr",
+      "category": "soups",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "4002359001237",
+      "name": "Knorr Beef Soup",
+      "brand": "Knorr",
+      "category": "soups",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "4015000962163",
+      "name": "Red Bull Blue Edition",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "4015000962164",
+      "name": "Red Bull Red Edition",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "4015000962165",
+      "name": "Red Bull Green Edition",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "4015000962166",
+      "name": "Red Bull Sugar Free",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000159475908",
+      "name": "Evian Water 1L",
+      "brand": "Evian",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 0,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159475909",
+      "name": "Evian Water 500ml",
+      "brand": "Evian",
+      "category": "beverages",
+      "carbon_footprint": 0.08,
+      "plastic_impact": 0,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159475910",
+      "name": "Evian Water 330ml",
+      "brand": "Evian",
+      "category": "beverages",
+      "carbon_footprint": 0.06,
+      "plastic_impact": 0,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014536",
+      "name": "Powerade Ion4",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014537",
+      "name": "Powerade Zero",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.2,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014538",
+      "name": "Powerade Blue",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014539",
+      "name": "Powerade Red",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014540",
+      "name": "Aquarius Orange",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014541",
+      "name": "Aquarius Peach",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014542",
+      "name": "Innocent Smoothie Berry",
+      "brand": "Innocent",
+      "category": "beverages",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 25,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014543",
+      "name": "Innocent Smoothie Mango",
+      "brand": "Innocent",
+      "category": "beverages",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 25,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014544",
+      "name": "Innocent Smoothie Green",
+      "brand": "Innocent",
+      "category": "beverages",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 25,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014545",
+      "name": "Innocent Apple Juice",
+      "brand": "Innocent",
+      "category": "beverages",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 25,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034912750",
+      "name": "Nescaf\u00c3\u00a9 Classic",
+      "brand": "Nescaf\u00c3\u00a9",
+      "category": "beverages",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "7613034912751",
+      "name": "Nescaf\u00c3\u00a9 Decaf",
+      "brand": "Nescaf\u00c3\u00a9",
+      "category": "beverages",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "7613034912752",
+      "name": "Nescaf\u00c3\u00a9 Espresso",
+      "brand": "Nescaf\u00c3\u00a9",
+      "category": "beverages",
+      "carbon_footprint": 0.75,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5449000000440",
+      "name": "Costa Coffee Mocha",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000000441",
+      "name": "Costa Coffee Cappuccino",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000000442",
+      "name": "Costa Coffee Americano",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000000443",
+      "name": "Costa Coffee Flat White",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000000444",
+      "name": "Costa Coffee Hot Chocolate",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "8001841101109",
+      "name": "Heinz Beans 4 Bean Mix",
+      "brand": "Heinz",
+      "category": "canned_food",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 0,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "8001841101110",
+      "name": "Heinz Tomato Soup",
+      "brand": "Heinz",
+      "category": "soups",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 0,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "8001841101111",
+      "name": "Heinz Chicken Soup",
+      "brand": "Heinz",
+      "category": "soups",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 0,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "8001841101112",
+      "name": "Heinz Vegetable Soup",
+      "brand": "Heinz",
+      "category": "soups",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 0,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "3017620425005",
+      "name": "Nutella with Cocoa",
+      "brand": "Ferrero",
+      "category": "spreads",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "3017620425006",
+      "name": "Ferrero Kinder Egg",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.65,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620425007",
+      "name": "Ferrero Kinder Chocolate",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.62,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620425008",
+      "name": "Ferrero Raffaello",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.75,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620425009",
+      "name": "Ferrero Mon Ch\u00c3\u00a9ri",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4015706407027",
+      "name": "Ritter Sport Milk Chocolate",
+      "brand": "Ritter Sport",
+      "category": "confectionery",
+      "carbon_footprint": 0.7,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4015706407028",
+      "name": "Ritter Sport White Chocolate",
+      "brand": "Ritter Sport",
+      "category": "confectionery",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4015706407029",
+      "name": "Ritter Sport Hazelnut",
+      "brand": "Ritter Sport",
+      "category": "confectionery",
+      "carbon_footprint": 0.75,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4015706407030",
+      "name": "Ritter Sport Crispy",
+      "brand": "Ritter Sport",
+      "category": "confectionery",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546416",
+      "name": "Walkers Sunbites",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546417",
+      "name": "Walkers Quavers",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546418",
+      "name": "Walkers Wotsits",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546419",
+      "name": "Walkers Doritos Tangy Cheese",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546420",
+      "name": "Walkers Doritos Cool Original",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546421",
+      "name": "Walkers Doritos Chilli Heatwave",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112637922",
+      "name": "Walkers Max",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112637923",
+      "name": "Walkers Ruffles",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112637924",
+      "name": "Walkers Phileas Fogg",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112637925",
+      "name": "Walkers Snack Jacks",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000054058",
+      "name": "Coca-Cola Light",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000054059",
+      "name": "Coca-Cola Life",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.15,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000054060",
+      "name": "Coca-Cola Upsized",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 38,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000054061",
+      "name": "Coca-Cola Zero Upsized",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.23,
+      "plastic_impact": 38,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159460440",
+      "name": "Dr Pepper",
+      "brand": "Dr Pepper",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159460441",
+      "name": "Dr Pepper Zero",
+      "brand": "Dr Pepper",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000159460442",
+      "name": "Dr Pepper Cherry",
+      "brand": "Dr Pepper",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131898",
+      "name": "Lilt Caribbean",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131899",
+      "name": "Lilt Zero",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.2,
+      "plastic_impact": 25,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131905",
+      "name": "Glaceau Smartwater",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.15,
+      "plastic_impact": 20,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000131906",
+      "name": "Glaceau Vitaminwater",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 20,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000211829",
+      "name": "Chaqwa Sparkling Water",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.08,
+      "plastic_impact": 0,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000211830",
+      "name": "Topo Chico",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 0,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "3017620422506",
+      "name": "Nutella B-Ready",
+      "brand": "Ferrero",
+      "category": "snacks",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620423507",
+      "name": "Tic Tac X-Fresh",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 2,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620423508",
+      "name": "Tic Tac Mint",
+      "brand": "Ferrero",
+      "category": "confectionery",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 2,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4002359001238",
+      "name": "Knorr Pasta Pot",
+      "brand": "Knorr",
+      "category": "instant_meals",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4002359001239",
+      "name": "Knorr Rice Pot",
+      "brand": "Knorr",
+      "category": "instant_meals",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4002359001240",
+      "name": "Knorr Noodle Pot",
+      "brand": "Knorr",
+      "category": "instant_meals",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001505005596",
+      "name": "Lindt Hello",
+      "brand": "Lindt",
+      "category": "confectionery",
+      "carbon_footprint": 0.65,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001505005597",
+      "name": "Lindt Pistachio",
+      "brand": "Lindt",
+      "category": "confectionery",
+      "carbon_footprint": 0.88,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8001505005598",
+      "name": "Lindt Orange",
+      "brand": "Lindt",
+      "category": "confectionery",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7622210100224",
+      "name": "Milka Drops",
+      "brand": "Milka",
+      "category": "confectionery",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 2,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7622210100225",
+      "name": "Milka Shots",
+      "brand": "Milka",
+      "category": "confectionery",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626848",
+      "name": "Nestl\u00c3\u00a9 After Eight",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.62,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626849",
+      "name": "Nestl\u00c3\u00a9 Rowntree's Fruit Gums",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626850",
+      "name": "Nestl\u00c3\u00a9 Rowntree's Fruit Pastilles",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "7613034626851",
+      "name": "Nestl\u00c3\u00a9 Blue Riband",
+      "brand": "Nestl\u00c3\u00a9",
+      "category": "confectionery",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "8076809513758",
+      "name": "Barilla Lasagne",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8076809513759",
+      "name": "Barilla Cannelloni",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8076809513760",
+      "name": "Barilla Tortiglioni",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310433",
+      "name": "Kellogg's Bran Flakes",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310434",
+      "name": "Kellogg's Weetabix",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 10,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "8000500310435",
+      "name": "Kellogg's Weetabix Protein",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 10,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "3228857000170",
+      "name": "Danone Light Yogurt",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3228857000171",
+      "name": "Danone Alpro Oat Yogurt",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 6,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3228857000172",
+      "name": "Danone Alpro Almond Yogurt",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 6,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3228857000173",
+      "name": "Danone Actimel",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.62,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3228857000174",
+      "name": "Danone Oykos Greek Style",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000000445",
+      "name": "Costa Coffee Cold Brew",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 20,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000000446",
+      "name": "Costa Coffee Nitro",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.4,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5449000000447",
+      "name": "Costa Coffee Frappuccino",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 20,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014546",
+      "name": "Innocent Coconut Water",
+      "brand": "Innocent",
+      "category": "beverages",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 15,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014547",
+      "name": "Innocent Orange Juice",
+      "brand": "Innocent",
+      "category": "beverages",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 25,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5449000014548",
+      "name": "Innocent Pineapple Juice",
+      "brand": "Innocent",
+      "category": "beverages",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 25,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546422",
+      "name": "Tayto Cheese & Onion",
+      "brand": "Tayto",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546423",
+      "name": "Tayto Salt & Vinegar",
+      "brand": "Tayto",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546424",
+      "name": "Tayto Prawn Cocktail",
+      "brand": "Tayto",
+      "category": "snacks",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546425",
+      "name": "Tayto Smokey Bacon",
+      "brand": "Tayto",
+      "category": "snacks",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000112546426",
+      "name": "Tayto Cheese Toastie",
+      "brand": "Tayto",
+      "category": "snacks",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333936",
+      "name": "Haribo Chamallows",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333937",
+      "name": "Haribo Worms",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333938",
+      "name": "Haribo Fried Eggs",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333939",
+      "name": "Haribo Footballs",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "4006381333940",
+      "name": "Haribo Super Mix",
+      "brand": "Haribo",
+      "category": "confectionery",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620423509",
+      "name": "Kellogg's Pop Tarts",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "3017620423510",
+      "name": "Kellogg's Rice Krispies Treats",
+      "brand": "Kellogg's",
+      "category": "breakfast_cereals",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001000",
+      "name": "Barilla Penne",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001001",
+      "name": "Haribo Salt & Vinegar",
+      "brand": "Haribo",
+      "category": "snacks",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 10,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001002",
+      "name": "Barilla Marinara Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 18,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001003",
+      "name": "Monster Mineral Water",
+      "brand": "Monster",
+      "category": "beverages",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 21,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001004",
+      "name": "Nescafe Lemon Lime",
+      "brand": "Nescafe",
+      "category": "beverages",
+      "carbon_footprint": 0.19,
+      "plastic_impact": 21,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001005",
+      "name": "Oatly Chocolate Milk",
+      "brand": "Oatly",
+      "category": "dairy",
+      "carbon_footprint": 0.66,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001006",
+      "name": "Sour Patch Kids Licorice",
+      "brand": "Sour Patch Kids",
+      "category": "candy",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001007",
+      "name": "Oatly Cottage Cheese",
+      "brand": "Oatly",
+      "category": "dairy",
+      "carbon_footprint": 0.57,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001008",
+      "name": "De Cecco Linguine",
+      "brand": "De Cecco",
+      "category": "pasta",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001009",
+      "name": "Barilla Alfredo Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.27,
+      "plastic_impact": 11,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001010",
+      "name": "Post Wheat Squares",
+      "brand": "Post",
+      "category": "cereals",
+      "carbon_footprint": 0.6,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001011",
+      "name": "Activia Strawberry Yogurt",
+      "brand": "Activia",
+      "category": "dairy",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001012",
+      "name": "Mueller's Orzo",
+      "brand": "Mueller's",
+      "category": "pasta",
+      "carbon_footprint": 0.4,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001013",
+      "name": "Barilla Alfredo Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.35,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001014",
+      "name": "Arla Greek Yogurt",
+      "brand": "Arla",
+      "category": "dairy",
+      "carbon_footprint": 0.57,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001015",
+      "name": "Swedish Fish Lollipops",
+      "brand": "Swedish Fish",
+      "category": "candy",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001016",
+      "name": "Kraft Marinara Sauce",
+      "brand": "Kraft",
+      "category": "sauces",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 19,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001017",
+      "name": "Barilla Alfredo Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 20,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001018",
+      "name": "Ronzoni Penne",
+      "brand": "Ronzoni",
+      "category": "pasta",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001019",
+      "name": "Kinder Jelly Beans",
+      "brand": "Kinder",
+      "category": "candy",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001020",
+      "name": "Oikos Creme Fraiche",
+      "brand": "Oikos",
+      "category": "dairy",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 11,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001021",
+      "name": "Barilla Ravioli",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001022",
+      "name": "Lay's Salt & Vinegar",
+      "brand": "Lay's",
+      "category": "snacks",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 15,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001023",
+      "name": "Alpro Drinking Yogurt",
+      "brand": "Alpro",
+      "category": "dairy",
+      "carbon_footprint": 0.66,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001024",
+      "name": "San Remo Tortellini",
+      "brand": "San Remo",
+      "category": "pasta",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001025",
+      "name": "Arla Milk",
+      "brand": "Arla",
+      "category": "dairy",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 7,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001026",
+      "name": "Kraft Pesto",
+      "brand": "Kraft",
+      "category": "sauces",
+      "carbon_footprint": 0.29,
+      "plastic_impact": 19,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001027",
+      "name": "Ferrero Chocolate Bar",
+      "brand": "Ferrero",
+      "category": "chocolate",
+      "carbon_footprint": 0.71,
+      "plastic_impact": 7,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001028",
+      "name": "Nestle Gummy Bears",
+      "brand": "Nestle",
+      "category": "candy",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001029",
+      "name": "Toblerone Chocolate Spread",
+      "brand": "Toblerone",
+      "category": "chocolate",
+      "carbon_footprint": 0.56,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001030",
+      "name": "Starburst BBQ Flavor",
+      "brand": "Starburst",
+      "category": "snacks",
+      "carbon_footprint": 0.46,
+      "plastic_impact": 13,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001031",
+      "name": "Alpro Drinking Yogurt",
+      "brand": "Alpro",
+      "category": "dairy",
+      "carbon_footprint": 0.77,
+      "plastic_impact": 7,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001032",
+      "name": "Oikos Cream Cheese",
+      "brand": "Oikos",
+      "category": "dairy",
+      "carbon_footprint": 0.8,
+      "plastic_impact": 13,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001033",
+      "name": "Green & Black Chocolate Spread",
+      "brand": "Green & Black",
+      "category": "chocolate",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001034",
+      "name": "Red Bull Zero Sugar",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.29,
+      "plastic_impact": 28,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001035",
+      "name": "Post Frosted Flakes",
+      "brand": "Post",
+      "category": "cereals",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 15,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001036",
+      "name": "Mars Chewy Candies",
+      "brand": "Mars",
+      "category": "candy",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001037",
+      "name": "Gallo Linguine",
+      "brand": "Gallo",
+      "category": "pasta",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001038",
+      "name": "Jacob's Animal Crackers",
+      "brand": "Jacob's",
+      "category": "biscuits",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 2,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001039",
+      "name": "Jacob's Shortbread",
+      "brand": "Jacob's",
+      "category": "biscuits",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001040",
+      "name": "Bahlsen Butter Cookies",
+      "brand": "Bahlsen",
+      "category": "biscuits",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001041",
+      "name": "Siggi Fruit Yogurt",
+      "brand": "Siggi",
+      "category": "dairy",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 7,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001042",
+      "name": "Oikos Parmesan",
+      "brand": "Oikos",
+      "category": "dairy",
+      "carbon_footprint": 0.67,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001043",
+      "name": "Ferrero Dark Chocolate",
+      "brand": "Ferrero",
+      "category": "chocolate",
+      "carbon_footprint": 0.76,
+      "plastic_impact": 6,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001044",
+      "name": "Nestle Lemon Lime",
+      "brand": "Nestle",
+      "category": "beverages",
+      "carbon_footprint": 0.21,
+      "plastic_impact": 17,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001045",
+      "name": "Healthy Choice Chicken Nuggets",
+      "brand": "Healthy Choice",
+      "category": "frozen_food",
+      "carbon_footprint": 0.59,
+      "plastic_impact": 19,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001046",
+      "name": "Kraft Marinara Sauce",
+      "brand": "Kraft",
+      "category": "sauces",
+      "carbon_footprint": 0.29,
+      "plastic_impact": 16,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001047",
+      "name": "Post Chocolate Flakes",
+      "brand": "Post",
+      "category": "cereals",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 9,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001048",
+      "name": "Toblerone Chocolate Sandwich",
+      "brand": "Toblerone",
+      "category": "biscuits",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001049",
+      "name": "Schweppes Energy Shot",
+      "brand": "Schweppes",
+      "category": "beverages",
+      "carbon_footprint": 0.29,
+      "plastic_impact": 23,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001050",
+      "name": "Crisps Popcorn",
+      "brand": "Crisps",
+      "category": "snacks",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001051",
+      "name": "Lotus Butter Cookies",
+      "brand": "Lotus",
+      "category": "biscuits",
+      "carbon_footprint": 0.59,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001052",
+      "name": "Biscoff Sugar Cookies",
+      "brand": "Biscoff",
+      "category": "biscuits",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001053",
+      "name": "Danone Creme Fraiche",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001054",
+      "name": "Toblerone Cream biscuits",
+      "brand": "Toblerone",
+      "category": "biscuits",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001055",
+      "name": "Lotus Butter Cookies",
+      "brand": "Lotus",
+      "category": "biscuits",
+      "carbon_footprint": 0.54,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001056",
+      "name": "Hershey Hard Candies",
+      "brand": "Hershey",
+      "category": "candy",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001057",
+      "name": "Heinz Mustard",
+      "brand": "Heinz",
+      "category": "sauces",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 16,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001058",
+      "name": "Barilla Rigatoni",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.46,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001059",
+      "name": "Pepsi Mineral Water",
+      "brand": "Pepsi",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 19,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001060",
+      "name": "Godiva Chocolate Chips",
+      "brand": "Godiva",
+      "category": "chocolate",
+      "carbon_footprint": 0.7,
+      "plastic_impact": 5,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001061",
+      "name": "Biscoff Shortbread",
+      "brand": "Biscoff",
+      "category": "biscuits",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001062",
+      "name": "Red Baron Pot Pies",
+      "brand": "Red Baron",
+      "category": "frozen_food",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001063",
+      "name": "Kellogg's Wheat Squares",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.63,
+      "plastic_impact": 14,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001064",
+      "name": "Siggi Cheddar Cheese",
+      "brand": "Siggi",
+      "category": "dairy",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001065",
+      "name": "Pringles Almonds",
+      "brand": "Pringles",
+      "category": "snacks",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001066",
+      "name": "Tabasco Mustard",
+      "brand": "Tabasco",
+      "category": "sauces",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 20,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001067",
+      "name": "Nestle Corn Flakes",
+      "brand": "Nestle",
+      "category": "cereals",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001068",
+      "name": "Quaker Fruit Loops",
+      "brand": "Quaker",
+      "category": "cereals",
+      "carbon_footprint": 0.63,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001069",
+      "name": "Malt-O-Meal Wheat Squares",
+      "brand": "Malt-O-Meal",
+      "category": "cereals",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 13,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001070",
+      "name": "Healthy Choice Frozen Vegetables",
+      "brand": "Healthy Choice",
+      "category": "frozen_food",
+      "carbon_footprint": 0.84,
+      "plastic_impact": 18,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001071",
+      "name": "Hershey Chocolate Chips",
+      "brand": "Hershey",
+      "category": "chocolate",
+      "carbon_footprint": 0.83,
+      "plastic_impact": 3,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001072",
+      "name": "Healthy Choice Sorbet",
+      "brand": "Healthy Choice",
+      "category": "frozen_food",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 20,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001073",
+      "name": "Ghirardelli Milk Chocolate",
+      "brand": "Ghirardelli",
+      "category": "chocolate",
+      "carbon_footprint": 0.46,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001074",
+      "name": "Chobani Strawberry Yogurt",
+      "brand": "Chobani",
+      "category": "dairy",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001075",
+      "name": "Quaker Rice Krispies",
+      "brand": "Quaker",
+      "category": "cereals",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001076",
+      "name": "Oreo Original Cookies",
+      "brand": "Oreo",
+      "category": "biscuits",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001077",
+      "name": "Monster Green Tea",
+      "brand": "Monster",
+      "category": "beverages",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 19,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001078",
+      "name": "Sweet Baby Ray Soy Sauce",
+      "brand": "Sweet Baby Ray",
+      "category": "sauces",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 11,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001079",
+      "name": "Lotus Original Cookies",
+      "brand": "Lotus",
+      "category": "biscuits",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001080",
+      "name": "Yoplait Parmesan",
+      "brand": "Yoplait",
+      "category": "dairy",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001081",
+      "name": "Swedish Fish Mints",
+      "brand": "Swedish Fish",
+      "category": "candy",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001082",
+      "name": "Cheetos Mixed Nuts",
+      "brand": "Cheetos",
+      "category": "snacks",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 7,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001083",
+      "name": "Classico Tomato Ketchup",
+      "brand": "Classico",
+      "category": "sauces",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 19,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001084",
+      "name": "Crisps Pretzels",
+      "brand": "Crisps",
+      "category": "snacks",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 13,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001085",
+      "name": "Milka Milk Chocolate",
+      "brand": "Milka",
+      "category": "chocolate",
+      "carbon_footprint": 0.67,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001086",
+      "name": "Mueller's Lasagna Sheets",
+      "brand": "Mueller's",
+      "category": "pasta",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001087",
+      "name": "San Remo Ravioli",
+      "brand": "San Remo",
+      "category": "pasta",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001088",
+      "name": "San Remo Fusilli",
+      "brand": "San Remo",
+      "category": "pasta",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001089",
+      "name": "Nestle Sparkling Water",
+      "brand": "Nestle",
+      "category": "beverages",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 19,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001090",
+      "name": "Classico Teriyaki Sauce",
+      "brand": "Classico",
+      "category": "sauces",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 20,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001091",
+      "name": "Nestle Caramel Chocolate",
+      "brand": "Nestle",
+      "category": "chocolate",
+      "carbon_footprint": 0.81,
+      "plastic_impact": 9,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001092",
+      "name": "Barilla Hot Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001093",
+      "name": "Ferrero Caramel Chocolate",
+      "brand": "Ferrero",
+      "category": "chocolate",
+      "carbon_footprint": 0.89,
+      "plastic_impact": 7,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001094",
+      "name": "Ronzoni Orzo",
+      "brand": "Ronzoni",
+      "category": "pasta",
+      "carbon_footprint": 0.46,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001095",
+      "name": "Danone Classic Cola",
+      "brand": "Danone",
+      "category": "beverages",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 19,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001096",
+      "name": "Pizza Hut Ice Cream",
+      "brand": "Pizza Hut",
+      "category": "frozen_food",
+      "carbon_footprint": 0.89,
+      "plastic_impact": 18,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001097",
+      "name": "Oreo Animal Crackers",
+      "brand": "Oreo",
+      "category": "biscuits",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001098",
+      "name": "General Mills Bran Flakes",
+      "brand": "General Mills",
+      "category": "cereals",
+      "carbon_footprint": 0.57,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001099",
+      "name": "Kellogg's Chocolate Flakes",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001100",
+      "name": "Birds Eye Frozen Vegetables",
+      "brand": "Birds Eye",
+      "category": "frozen_food",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 15,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001101",
+      "name": "Cadbury Chocolate Spread",
+      "brand": "Cadbury",
+      "category": "chocolate",
+      "carbon_footprint": 0.61,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001102",
+      "name": "Nature Valley Fruit Loops",
+      "brand": "Nature Valley",
+      "category": "cereals",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001103",
+      "name": "Sprite Spring Water",
+      "brand": "Sprite",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 27,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001104",
+      "name": "M&M's Gummy Bears",
+      "brand": "M&M's",
+      "category": "candy",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001105",
+      "name": "Ferrero Chocolate Chips",
+      "brand": "Ferrero",
+      "category": "chocolate",
+      "carbon_footprint": 0.44,
+      "plastic_impact": 9,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001106",
+      "name": "Coca-Cola Green Tea",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 30,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001107",
+      "name": "Kellogg's Fruit Loops",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001108",
+      "name": "Nestle Chocolate Chips",
+      "brand": "Nestle",
+      "category": "chocolate",
+      "carbon_footprint": 0.89,
+      "plastic_impact": 3,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001109",
+      "name": "Activia Butter",
+      "brand": "Activia",
+      "category": "dairy",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001110",
+      "name": "Nestle White Chocolate",
+      "brand": "Nestle",
+      "category": "chocolate",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 7,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001111",
+      "name": "Oikos Sour Cream",
+      "brand": "Oikos",
+      "category": "dairy",
+      "carbon_footprint": 0.67,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001112",
+      "name": "Lay's Sour Cream & Onion",
+      "brand": "Lay's",
+      "category": "snacks",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 10,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001113",
+      "name": "Mueller's Macaroni",
+      "brand": "Mueller's",
+      "category": "pasta",
+      "carbon_footprint": 0.31,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001114",
+      "name": "Oreo Butter Cookies",
+      "brand": "Oreo",
+      "category": "biscuits",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001115",
+      "name": "Ferrero Caramels",
+      "brand": "Ferrero",
+      "category": "candy",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001116",
+      "name": "M&M's Hard Candies",
+      "brand": "M&M's",
+      "category": "candy",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001117",
+      "name": "Kellogg's Muesli",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.69,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001118",
+      "name": "Heinz BBQ Sauce",
+      "brand": "Heinz",
+      "category": "sauces",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 11,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001119",
+      "name": "Huy Fong Pesto",
+      "brand": "Huy Fong",
+      "category": "sauces",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 16,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001120",
+      "name": "Pizza Hut Sorbet",
+      "brand": "Pizza Hut",
+      "category": "frozen_food",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 16,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001121",
+      "name": "Mars Gummy Bears",
+      "brand": "Mars",
+      "category": "candy",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001122",
+      "name": "Haribo Cheddar Cheese",
+      "brand": "Haribo",
+      "category": "snacks",
+      "carbon_footprint": 0.27,
+      "plastic_impact": 14,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001123",
+      "name": "Hershey Dark Chocolate",
+      "brand": "Hershey",
+      "category": "chocolate",
+      "carbon_footprint": 0.66,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001124",
+      "name": "Lean Cuisine Frozen Meals",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.43,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001125",
+      "name": "De Cecco Linguine",
+      "brand": "De Cecco",
+      "category": "pasta",
+      "carbon_footprint": 0.31,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001126",
+      "name": "Mars Hazelnut Chocolate",
+      "brand": "Mars",
+      "category": "chocolate",
+      "carbon_footprint": 0.83,
+      "plastic_impact": 8,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001127",
+      "name": "Oikos Butter",
+      "brand": "Oikos",
+      "category": "dairy",
+      "carbon_footprint": 0.77,
+      "plastic_impact": 15,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001128",
+      "name": "Starbucks Diet Cola",
+      "brand": "Starbucks",
+      "category": "beverages",
+      "carbon_footprint": 0.23,
+      "plastic_impact": 29,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001129",
+      "name": "Leibniz Graham Crackers",
+      "brand": "Leibniz",
+      "category": "biscuits",
+      "carbon_footprint": 0.46,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001130",
+      "name": "Nestle Rice Krispies",
+      "brand": "Nestle",
+      "category": "cereals",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001131",
+      "name": "Danone Creme Fraiche",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001132",
+      "name": "Nescafe Diet Cola",
+      "brand": "Nescafe",
+      "category": "beverages",
+      "carbon_footprint": 0.18,
+      "plastic_impact": 25,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001133",
+      "name": "Crisps Potato Chips",
+      "brand": "Crisps",
+      "category": "snacks",
+      "carbon_footprint": 0.24,
+      "plastic_impact": 10,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001134",
+      "name": "Tabasco Marinara Sauce",
+      "brand": "Tabasco",
+      "category": "sauces",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 10,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001135",
+      "name": "M&M's Lollipops",
+      "brand": "M&M's",
+      "category": "candy",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001136",
+      "name": "Nestle Frosted Flakes",
+      "brand": "Nestle",
+      "category": "cereals",
+      "carbon_footprint": 0.6,
+      "plastic_impact": 13,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001137",
+      "name": "Malt-O-Meal Rice Krispies",
+      "brand": "Malt-O-Meal",
+      "category": "cereals",
+      "carbon_footprint": 0.67,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001138",
+      "name": "Pepsi Orange Soda",
+      "brand": "Pepsi",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 29,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001139",
+      "name": "Birds Eye Frozen Pizza",
+      "brand": "Birds Eye",
+      "category": "frozen_food",
+      "carbon_footprint": 0.69,
+      "plastic_impact": 13,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001140",
+      "name": "Hershey Dark Chocolate",
+      "brand": "Hershey",
+      "category": "chocolate",
+      "carbon_footprint": 0.75,
+      "plastic_impact": 10,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001141",
+      "name": "Perrier Ice Tea",
+      "brand": "Perrier",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 15,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001142",
+      "name": "Barilla Marinara Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 13,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001143",
+      "name": "De Cecco Spaghetti",
+      "brand": "De Cecco",
+      "category": "pasta",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001144",
+      "name": "Coca-Cola Energy Drink",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.14,
+      "plastic_impact": 22,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001145",
+      "name": "Bahlsen Cream biscuits",
+      "brand": "Bahlsen",
+      "category": "biscuits",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 2,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001146",
+      "name": "Mueller's Orzo",
+      "brand": "Mueller's",
+      "category": "pasta",
+      "carbon_footprint": 0.31,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001147",
+      "name": "M&M's Tortilla Chips",
+      "brand": "M&M's",
+      "category": "snacks",
+      "carbon_footprint": 0.43,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001148",
+      "name": "Kinder Sour Candies",
+      "brand": "Kinder",
+      "category": "candy",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001149",
+      "name": "Kraft Teriyaki Sauce",
+      "brand": "Kraft",
+      "category": "sauces",
+      "carbon_footprint": 0.24,
+      "plastic_impact": 15,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001150",
+      "name": "Ferrero Dark Chocolate",
+      "brand": "Ferrero",
+      "category": "chocolate",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001151",
+      "name": "Jacob's Animal Crackers",
+      "brand": "Jacob's",
+      "category": "biscuits",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001152",
+      "name": "Danone Greek Yogurt",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.4,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001153",
+      "name": "Quaker Honey Nut Oats",
+      "brand": "Quaker",
+      "category": "cereals",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001154",
+      "name": "Costa Sparkling Water",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 29,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001155",
+      "name": "De Cecco Tortellini",
+      "brand": "De Cecco",
+      "category": "pasta",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001156",
+      "name": "Activia Parmesan",
+      "brand": "Activia",
+      "category": "dairy",
+      "carbon_footprint": 0.43,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001157",
+      "name": "Monster Ice Tea",
+      "brand": "Monster",
+      "category": "beverages",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 22,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001158",
+      "name": "Haribo Roasted Peanuts",
+      "brand": "Haribo",
+      "category": "snacks",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001159",
+      "name": "Tombstone Frozen Pizza",
+      "brand": "Tombstone",
+      "category": "frozen_food",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 14,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001160",
+      "name": "Lotus Digestive",
+      "brand": "Lotus",
+      "category": "biscuits",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001161",
+      "name": "Frank's Hoisin Sauce",
+      "brand": "Frank's",
+      "category": "sauces",
+      "carbon_footprint": 0.23,
+      "plastic_impact": 15,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001162",
+      "name": "Fanta Green Tea",
+      "brand": "Fanta",
+      "category": "beverages",
+      "carbon_footprint": 0.29,
+      "plastic_impact": 28,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001163",
+      "name": "Quaker Wheat Squares",
+      "brand": "Quaker",
+      "category": "cereals",
+      "carbon_footprint": 0.69,
+      "plastic_impact": 13,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001164",
+      "name": "Nescafe Lemon Lime",
+      "brand": "Nescafe",
+      "category": "beverages",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 20,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001165",
+      "name": "Yoplait Creme Fraiche",
+      "brand": "Yoplait",
+      "category": "dairy",
+      "carbon_footprint": 0.71,
+      "plastic_impact": 14,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001166",
+      "name": "Barilla Spaghetti",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001167",
+      "name": "Nestle Energy Drink",
+      "brand": "Nestle",
+      "category": "beverages",
+      "carbon_footprint": 0.15,
+      "plastic_impact": 21,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001168",
+      "name": "Costa Sparkling Water",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.15,
+      "plastic_impact": 26,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001169",
+      "name": "Siggi Cream Cheese",
+      "brand": "Siggi",
+      "category": "dairy",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 9,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001170",
+      "name": "Doritos Classic Crisps",
+      "brand": "Doritos",
+      "category": "snacks",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001171",
+      "name": "San Remo Rigatoni",
+      "brand": "San Remo",
+      "category": "pasta",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001172",
+      "name": "Alpro Cream Cheese",
+      "brand": "Alpro",
+      "category": "dairy",
+      "carbon_footprint": 0.6,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001173",
+      "name": "Red Bull Ice Tea",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.13,
+      "plastic_impact": 30,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001174",
+      "name": "Danone Lemon Lime",
+      "brand": "Danone",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 18,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001175",
+      "name": "Nature Valley Corn Flakes",
+      "brand": "Nature Valley",
+      "category": "cereals",
+      "carbon_footprint": 0.6,
+      "plastic_impact": 13,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001176",
+      "name": "Gallo Orzo",
+      "brand": "Gallo",
+      "category": "pasta",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001177",
+      "name": "Milka Graham Crackers",
+      "brand": "Milka",
+      "category": "biscuits",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001178",
+      "name": "Quaker Chocolate Flakes",
+      "brand": "Quaker",
+      "category": "cereals",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001179",
+      "name": "Chobani Milk",
+      "brand": "Chobani",
+      "category": "dairy",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001180",
+      "name": "DiGiorno Frozen Pizza",
+      "brand": "DiGiorno",
+      "category": "frozen_food",
+      "carbon_footprint": 0.71,
+      "plastic_impact": 13,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001181",
+      "name": "Sweet Baby Ray Soy Sauce",
+      "brand": "Sweet Baby Ray",
+      "category": "sauces",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 11,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001182",
+      "name": "Fage Cream Cheese",
+      "brand": "Fage",
+      "category": "dairy",
+      "carbon_footprint": 0.66,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001183",
+      "name": "Tombstone Ice Cream",
+      "brand": "Tombstone",
+      "category": "frozen_food",
+      "carbon_footprint": 0.62,
+      "plastic_impact": 16,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001184",
+      "name": "Nestle White Chocolate",
+      "brand": "Nestle",
+      "category": "chocolate",
+      "carbon_footprint": 0.81,
+      "plastic_impact": 4,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001185",
+      "name": "Lean Cuisine Frozen Dumplings",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.73,
+      "plastic_impact": 14,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001186",
+      "name": "Barilla Tomato Ketchup",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.22,
+      "plastic_impact": 12,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001187",
+      "name": "Schweppes Green Tea",
+      "brand": "Schweppes",
+      "category": "beverages",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 19,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001188",
+      "name": "Siggi Chocolate Milk",
+      "brand": "Siggi",
+      "category": "dairy",
+      "carbon_footprint": 0.66,
+      "plastic_impact": 13,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001189",
+      "name": "M&M's Mixed Nuts",
+      "brand": "M&M's",
+      "category": "snacks",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001190",
+      "name": "McVitie's Wafers",
+      "brand": "McVitie's",
+      "category": "biscuits",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001191",
+      "name": "De Cecco Fusilli",
+      "brand": "De Cecco",
+      "category": "pasta",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001192",
+      "name": "Stouffer's Sorbet",
+      "brand": "Stouffer's",
+      "category": "frozen_food",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 10,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001193",
+      "name": "Hershey Chocolate Spread",
+      "brand": "Hershey",
+      "category": "chocolate",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001194",
+      "name": "Quaker Granola",
+      "brand": "Quaker",
+      "category": "cereals",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 11,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001195",
+      "name": "Biscoff Shortbread",
+      "brand": "Biscoff",
+      "category": "biscuits",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 2,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001196",
+      "name": "Danone Energy Drink",
+      "brand": "Danone",
+      "category": "beverages",
+      "carbon_footprint": 0.24,
+      "plastic_impact": 18,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001197",
+      "name": "Lindt Mint Chocolate",
+      "brand": "Lindt",
+      "category": "chocolate",
+      "carbon_footprint": 0.8,
+      "plastic_impact": 3,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001198",
+      "name": "Lean Cuisine Fish Sticks",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.81,
+      "plastic_impact": 17,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001199",
+      "name": "Cadbury Chocolate Chips",
+      "brand": "Cadbury",
+      "category": "chocolate",
+      "carbon_footprint": 0.88,
+      "plastic_impact": 10,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001200",
+      "name": "Starburst Cheese & Onion",
+      "brand": "Starburst",
+      "category": "snacks",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 13,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001201",
+      "name": "Chobani Greek Yogurt",
+      "brand": "Chobani",
+      "category": "dairy",
+      "carbon_footprint": 0.74,
+      "plastic_impact": 15,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001202",
+      "name": "Skittles Cheese & Onion",
+      "brand": "Skittles",
+      "category": "snacks",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 15,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001203",
+      "name": "Pizza Hut Frozen Meals",
+      "brand": "Pizza Hut",
+      "category": "frozen_food",
+      "carbon_footprint": 0.87,
+      "plastic_impact": 15,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001204",
+      "name": "Green & Black Chocolate Spread",
+      "brand": "Green & Black",
+      "category": "chocolate",
+      "carbon_footprint": 0.82,
+      "plastic_impact": 3,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001205",
+      "name": "Jolly Rancher Sour Candies",
+      "brand": "Jolly Rancher",
+      "category": "candy",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 7,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001206",
+      "name": "Nestle Classic Cola",
+      "brand": "Nestle",
+      "category": "beverages",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 23,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001207",
+      "name": "Bahlsen Wafers",
+      "brand": "Bahlsen",
+      "category": "biscuits",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001208",
+      "name": "Crisps Potato Chips",
+      "brand": "Crisps",
+      "category": "snacks",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001209",
+      "name": "Huy Fong Alfredo Sauce",
+      "brand": "Huy Fong",
+      "category": "sauces",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 18,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001210",
+      "name": "Pepsi Mineral Water",
+      "brand": "Pepsi",
+      "category": "beverages",
+      "carbon_footprint": 0.12,
+      "plastic_impact": 16,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001211",
+      "name": "McVitie's Animal Crackers",
+      "brand": "McVitie's",
+      "category": "biscuits",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001212",
+      "name": "Hershey Almond Chocolate",
+      "brand": "Hershey",
+      "category": "chocolate",
+      "carbon_footprint": 0.86,
+      "plastic_impact": 7,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001213",
+      "name": "Toblerone Wafers",
+      "brand": "Toblerone",
+      "category": "biscuits",
+      "carbon_footprint": 0.31,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001214",
+      "name": "M&M's Chocolate Candies",
+      "brand": "M&M's",
+      "category": "candy",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001215",
+      "name": "Activia Creme Fraiche",
+      "brand": "Activia",
+      "category": "dairy",
+      "carbon_footprint": 0.55,
+      "plastic_impact": 11,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001216",
+      "name": "Kellogg's Bran Flakes",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001217",
+      "name": "Fanta Grape Juice",
+      "brand": "Fanta",
+      "category": "beverages",
+      "carbon_footprint": 0.24,
+      "plastic_impact": 24,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001218",
+      "name": "General Mills Rice Krispies",
+      "brand": "General Mills",
+      "category": "cereals",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 10,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001219",
+      "name": "Lean Cuisine Ice Cream",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.8,
+      "plastic_impact": 17,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001220",
+      "name": "Stouffer's Frozen Dumplings",
+      "brand": "Stouffer's",
+      "category": "frozen_food",
+      "carbon_footprint": 0.63,
+      "plastic_impact": 11,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001221",
+      "name": "Ferrero Caramels",
+      "brand": "Ferrero",
+      "category": "candy",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001222",
+      "name": "Nature Valley Oatmeal",
+      "brand": "Nature Valley",
+      "category": "cereals",
+      "carbon_footprint": 0.67,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001223",
+      "name": "Lean Cuisine Pot Pies",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.46,
+      "plastic_impact": 16,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001224",
+      "name": "Lay's Cheddar Cheese",
+      "brand": "Lay's",
+      "category": "snacks",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 13,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001225",
+      "name": "Fage Greek Yogurt",
+      "brand": "Fage",
+      "category": "dairy",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 7,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001226",
+      "name": "McVitie's Shortbread",
+      "brand": "McVitie's",
+      "category": "biscuits",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001227",
+      "name": "Milka Oatmeal Cookies",
+      "brand": "Milka",
+      "category": "biscuits",
+      "carbon_footprint": 0.52,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001228",
+      "name": "Lindt Caramel Chocolate",
+      "brand": "Lindt",
+      "category": "chocolate",
+      "carbon_footprint": 0.54,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001229",
+      "name": "Nescafe Green Tea",
+      "brand": "Nescafe",
+      "category": "beverages",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 16,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001230",
+      "name": "Cheetos Popcorn",
+      "brand": "Cheetos",
+      "category": "snacks",
+      "carbon_footprint": 0.23,
+      "plastic_impact": 9,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001231",
+      "name": "Kraft Soy Sauce",
+      "brand": "Kraft",
+      "category": "sauces",
+      "carbon_footprint": 0.27,
+      "plastic_impact": 11,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001232",
+      "name": "Walkers Tortilla Chips",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001233",
+      "name": "Nescafe Cranberry Juice",
+      "brand": "Nescafe",
+      "category": "beverages",
+      "carbon_footprint": 0.4,
+      "plastic_impact": 22,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001234",
+      "name": "Kraft Pesto",
+      "brand": "Kraft",
+      "category": "sauces",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001235",
+      "name": "Bahlsen Sugar Cookies",
+      "brand": "Bahlsen",
+      "category": "biscuits",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001236",
+      "name": "General Mills Wheat Squares",
+      "brand": "General Mills",
+      "category": "cereals",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 13,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001237",
+      "name": "Post Oatmeal",
+      "brand": "Post",
+      "category": "cereals",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001238",
+      "name": "Sweet Baby Ray Mustard",
+      "brand": "Sweet Baby Ray",
+      "category": "sauces",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 20,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001239",
+      "name": "Milka Mint Chocolate",
+      "brand": "Milka",
+      "category": "chocolate",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 8,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001240",
+      "name": "Chobani Cheddar Cheese",
+      "brand": "Chobani",
+      "category": "dairy",
+      "carbon_footprint": 0.62,
+      "plastic_impact": 6,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001241",
+      "name": "DiGiorno Frozen Pizza",
+      "brand": "DiGiorno",
+      "category": "frozen_food",
+      "carbon_footprint": 0.81,
+      "plastic_impact": 15,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001242",
+      "name": "Oikos Butter",
+      "brand": "Oikos",
+      "category": "dairy",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 11,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001243",
+      "name": "Barilla Linguine",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001244",
+      "name": "Campbell's Salsa",
+      "brand": "Campbell's",
+      "category": "sauces",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 19,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001245",
+      "name": "Barilla Tomato Ketchup",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 16,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001246",
+      "name": "Barilla Spaghetti",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001247",
+      "name": "Red Baron French Fries",
+      "brand": "Red Baron",
+      "category": "frozen_food",
+      "carbon_footprint": 0.81,
+      "plastic_impact": 15,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001248",
+      "name": "M&M's Sour Cream & Onion",
+      "brand": "M&M's",
+      "category": "snacks",
+      "carbon_footprint": 0.24,
+      "plastic_impact": 9,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001249",
+      "name": "Costa Ice Tea",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.13,
+      "plastic_impact": 18,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001250",
+      "name": "Bahlsen Shortbread",
+      "brand": "Bahlsen",
+      "category": "biscuits",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001251",
+      "name": "Tombstone Sorbet",
+      "brand": "Tombstone",
+      "category": "frozen_food",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 20,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001252",
+      "name": "Red Baron Frozen Vegetables",
+      "brand": "Red Baron",
+      "category": "frozen_food",
+      "carbon_footprint": 0.6,
+      "plastic_impact": 20,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001253",
+      "name": "Post Fruit Loops",
+      "brand": "Post",
+      "category": "cereals",
+      "carbon_footprint": 0.6,
+      "plastic_impact": 15,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001254",
+      "name": "Jacob's Oatmeal Cookies",
+      "brand": "Jacob's",
+      "category": "biscuits",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 2,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001255",
+      "name": "Ferrero Lollipops",
+      "brand": "Ferrero",
+      "category": "candy",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001256",
+      "name": "Oatly Strawberry Yogurt",
+      "brand": "Oatly",
+      "category": "dairy",
+      "carbon_footprint": 0.75,
+      "plastic_impact": 11,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001257",
+      "name": "Kinder Dark Chocolate",
+      "brand": "Kinder",
+      "category": "chocolate",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 4,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001258",
+      "name": "McVitie's Original Cookies",
+      "brand": "McVitie's",
+      "category": "biscuits",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 2,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001259",
+      "name": "Lean Cuisine Frozen Meals",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.67,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001260",
+      "name": "Jacob's Sugar Cookies",
+      "brand": "Jacob's",
+      "category": "biscuits",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001261",
+      "name": "Coca-Cola Green Tea",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.29,
+      "plastic_impact": 25,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001262",
+      "name": "Barilla Tortellini",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001263",
+      "name": "Sour Patch Kids Sour Candies",
+      "brand": "Sour Patch Kids",
+      "category": "candy",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001264",
+      "name": "Crisps Trail Mix",
+      "brand": "Crisps",
+      "category": "snacks",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001265",
+      "name": "Frank's Pesto",
+      "brand": "Frank's",
+      "category": "sauces",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 11,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001266",
+      "name": "Evian Green Tea",
+      "brand": "Evian",
+      "category": "beverages",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 24,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001267",
+      "name": "Monster Cranberry Juice",
+      "brand": "Monster",
+      "category": "beverages",
+      "carbon_footprint": 0.4,
+      "plastic_impact": 24,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001268",
+      "name": "Barilla Fettuccine",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001269",
+      "name": "Frank's Alfredo Sauce",
+      "brand": "Frank's",
+      "category": "sauces",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 14,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001270",
+      "name": "Post Honey Nut Oats",
+      "brand": "Post",
+      "category": "cereals",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 13,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001271",
+      "name": "Chobani Strawberry Yogurt",
+      "brand": "Chobani",
+      "category": "dairy",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001272",
+      "name": "Toblerone Butter Cookies",
+      "brand": "Toblerone",
+      "category": "biscuits",
+      "carbon_footprint": 0.43,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001273",
+      "name": "Lotus Wafers",
+      "brand": "Lotus",
+      "category": "biscuits",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 3,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001274",
+      "name": "Ghirardelli Chocolate Spread",
+      "brand": "Ghirardelli",
+      "category": "chocolate",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 9,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001275",
+      "name": "Malt-O-Meal Rice Krispies",
+      "brand": "Malt-O-Meal",
+      "category": "cereals",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001276",
+      "name": "Cadbury Chocolate Chips",
+      "brand": "Cadbury",
+      "category": "chocolate",
+      "carbon_footprint": 0.54,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001277",
+      "name": "Toblerone Trail Mix",
+      "brand": "Toblerone",
+      "category": "snacks",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 14,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001278",
+      "name": "Tabasco Teriyaki Sauce",
+      "brand": "Tabasco",
+      "category": "sauces",
+      "carbon_footprint": 0.38,
+      "plastic_impact": 18,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001279",
+      "name": "Perrier Cappuccino",
+      "brand": "Perrier",
+      "category": "beverages",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 17,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001280",
+      "name": "Sprite Latte",
+      "brand": "Sprite",
+      "category": "beverages",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 25,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001281",
+      "name": "Tombstone Pot Pies",
+      "brand": "Tombstone",
+      "category": "frozen_food",
+      "carbon_footprint": 0.79,
+      "plastic_impact": 10,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001282",
+      "name": "Pizza Hut Pot Pies",
+      "brand": "Pizza Hut",
+      "category": "frozen_food",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 18,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001283",
+      "name": "Jacob's Wafers",
+      "brand": "Jacob's",
+      "category": "biscuits",
+      "carbon_footprint": 0.42,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001284",
+      "name": "Red Bull Black Coffee",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 20,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001285",
+      "name": "Walkers Cheese & Onion",
+      "brand": "Walkers",
+      "category": "snacks",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001286",
+      "name": "Nestle Chewy Candies",
+      "brand": "Nestle",
+      "category": "candy",
+      "carbon_footprint": 0.36,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001287",
+      "name": "Huy Fong Mustard",
+      "brand": "Huy Fong",
+      "category": "sauces",
+      "carbon_footprint": 0.29,
+      "plastic_impact": 19,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001288",
+      "name": "Gallo Ravioli",
+      "brand": "Gallo",
+      "category": "pasta",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001289",
+      "name": "Lotus Digestive",
+      "brand": "Lotus",
+      "category": "biscuits",
+      "carbon_footprint": 0.44,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001290",
+      "name": "Toblerone Salt & Vinegar",
+      "brand": "Toblerone",
+      "category": "snacks",
+      "carbon_footprint": 0.45,
+      "plastic_impact": 9,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001291",
+      "name": "Godiva Caramel Chocolate",
+      "brand": "Godiva",
+      "category": "chocolate",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 9,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001292",
+      "name": "San Remo Rigatoni",
+      "brand": "San Remo",
+      "category": "pasta",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001293",
+      "name": "Pizza Hut Chicken Nuggets",
+      "brand": "Pizza Hut",
+      "category": "frozen_food",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 19,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001294",
+      "name": "Jolly Rancher Licorice",
+      "brand": "Jolly Rancher",
+      "category": "candy",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001295",
+      "name": "DiGiorno Sorbet",
+      "brand": "DiGiorno",
+      "category": "frozen_food",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 20,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001296",
+      "name": "Skittles Trail Mix",
+      "brand": "Skittles",
+      "category": "snacks",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001297",
+      "name": "Danone Lemon Lime",
+      "brand": "Danone",
+      "category": "beverages",
+      "carbon_footprint": 0.16,
+      "plastic_impact": 23,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001298",
+      "name": "Coca-Cola Cranberry Juice",
+      "brand": "Coca-Cola",
+      "category": "beverages",
+      "carbon_footprint": 0.1,
+      "plastic_impact": 27,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001299",
+      "name": "Frank's Teriyaki Sauce",
+      "brand": "Frank's",
+      "category": "sauces",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001300",
+      "name": "Bahlsen Wafers",
+      "brand": "Bahlsen",
+      "category": "biscuits",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001301",
+      "name": "Ferrero Almond Chocolate",
+      "brand": "Ferrero",
+      "category": "chocolate",
+      "carbon_footprint": 0.4,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001302",
+      "name": "Malt-O-Meal Rice Krispies",
+      "brand": "Malt-O-Meal",
+      "category": "cereals",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 8,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001303",
+      "name": "Oikos Butter",
+      "brand": "Oikos",
+      "category": "dairy",
+      "carbon_footprint": 0.74,
+      "plastic_impact": 9,
+      "ecoscore": "D",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001304",
+      "name": "Mars Jelly Beans",
+      "brand": "Mars",
+      "category": "candy",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001305",
+      "name": "Malt-O-Meal Raisin Bran",
+      "brand": "Malt-O-Meal",
+      "category": "cereals",
+      "carbon_footprint": 0.57,
+      "plastic_impact": 11,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001306",
+      "name": "Heinz Teriyaki Sauce",
+      "brand": "Heinz",
+      "category": "sauces",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 20,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001307",
+      "name": "Ronzoni Spaghetti",
+      "brand": "Ronzoni",
+      "category": "pasta",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001308",
+      "name": "Haribo Mixed Nuts",
+      "brand": "Haribo",
+      "category": "snacks",
+      "carbon_footprint": 0.47,
+      "plastic_impact": 11,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001309",
+      "name": "Kellogg's Honey Nut Oats",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 9,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001310",
+      "name": "Oatly Creme Fraiche",
+      "brand": "Oatly",
+      "category": "dairy",
+      "carbon_footprint": 0.51,
+      "plastic_impact": 12,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001311",
+      "name": "Biscoff Chocolate Sandwich",
+      "brand": "Biscoff",
+      "category": "biscuits",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001312",
+      "name": "Sour Patch Kids Cotton Candy",
+      "brand": "Sour Patch Kids",
+      "category": "candy",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001313",
+      "name": "Barilla Hot Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.31,
+      "plastic_impact": 16,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001314",
+      "name": "Sweet Baby Ray Mayonnaise",
+      "brand": "Sweet Baby Ray",
+      "category": "sauces",
+      "carbon_footprint": 0.24,
+      "plastic_impact": 10,
+      "ecoscore": "A",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001315",
+      "name": "De Cecco Penne",
+      "brand": "De Cecco",
+      "category": "pasta",
+      "carbon_footprint": 0.44,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001316",
+      "name": "Milka Chocolate Chips",
+      "brand": "Milka",
+      "category": "chocolate",
+      "carbon_footprint": 0.72,
+      "plastic_impact": 9,
+      "ecoscore": "D",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001317",
+      "name": "Huy Fong Mustard",
+      "brand": "Huy Fong",
+      "category": "sauces",
+      "carbon_footprint": 0.37,
+      "plastic_impact": 12,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001318",
+      "name": "Kellogg's Granola",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.64,
+      "plastic_impact": 9,
+      "ecoscore": "C",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001319",
+      "name": "Arla Mozzarella",
+      "brand": "Arla",
+      "category": "dairy",
+      "carbon_footprint": 0.5,
+      "plastic_impact": 7,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001320",
+      "name": "Mueller's Orzo",
+      "brand": "Mueller's",
+      "category": "pasta",
+      "carbon_footprint": 0.49,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001321",
+      "name": "Sour Patch Kids Cheese & Onion",
+      "brand": "Sour Patch Kids",
+      "category": "snacks",
+      "carbon_footprint": 0.24,
+      "plastic_impact": 6,
+      "ecoscore": "A",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001322",
+      "name": "Gallo Fusilli",
+      "brand": "Gallo",
+      "category": "pasta",
+      "carbon_footprint": 0.46,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001323",
+      "name": "Kinder Chocolate Chips",
+      "brand": "Kinder",
+      "category": "chocolate",
+      "carbon_footprint": 0.73,
+      "plastic_impact": 8,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001324",
+      "name": "Oreo Oatmeal Cookies",
+      "brand": "Oreo",
+      "category": "biscuits",
+      "carbon_footprint": 0.58,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001325",
+      "name": "Barilla Rigatoni",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.43,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001326",
+      "name": "Ferrero Mints",
+      "brand": "Ferrero",
+      "category": "candy",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001327",
+      "name": "Costa Black Coffee",
+      "brand": "Costa",
+      "category": "beverages",
+      "carbon_footprint": 0.13,
+      "plastic_impact": 26,
+      "ecoscore": "A",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001328",
+      "name": "Lean Cuisine Frozen Burritos",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.43,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001329",
+      "name": "Haribo Popcorn",
+      "brand": "Haribo",
+      "category": "snacks",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 10,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001330",
+      "name": "Quaker Fruit Loops",
+      "brand": "Quaker",
+      "category": "cereals",
+      "carbon_footprint": 0.61,
+      "plastic_impact": 14,
+      "ecoscore": "C",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001331",
+      "name": "De Cecco Tortellini",
+      "brand": "De Cecco",
+      "category": "pasta",
+      "carbon_footprint": 0.31,
+      "plastic_impact": 7,
+      "ecoscore": "B",
+      "packaging_type": "metal"
+    },
+    {
+      "barcode": "5000000001332",
+      "name": "Red Bull Mineral Water",
+      "brand": "Red Bull",
+      "category": "beverages",
+      "carbon_footprint": 0.28,
+      "plastic_impact": 27,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001333",
+      "name": "Tombstone Frozen Dumplings",
+      "brand": "Tombstone",
+      "category": "frozen_food",
+      "carbon_footprint": 0.78,
+      "plastic_impact": 11,
+      "ecoscore": "D",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001334",
+      "name": "Red Baron Frozen Meals",
+      "brand": "Red Baron",
+      "category": "frozen_food",
+      "carbon_footprint": 0.75,
+      "plastic_impact": 15,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001335",
+      "name": "Milka Shortbread",
+      "brand": "Milka",
+      "category": "biscuits",
+      "carbon_footprint": 0.33,
+      "plastic_impact": 4,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001336",
+      "name": "Nestle Mineral Water",
+      "brand": "Nestle",
+      "category": "beverages",
+      "carbon_footprint": 0.25,
+      "plastic_impact": 26,
+      "ecoscore": "A",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001337",
+      "name": "Lean Cuisine French Fries",
+      "brand": "Lean Cuisine",
+      "category": "frozen_food",
+      "carbon_footprint": 0.4,
+      "plastic_impact": 14,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001338",
+      "name": "Leibniz Shortbread",
+      "brand": "Leibniz",
+      "category": "biscuits",
+      "carbon_footprint": 0.3,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001339",
+      "name": "Kellogg's Honey Nut Oats",
+      "brand": "Kellogg's",
+      "category": "cereals",
+      "carbon_footprint": 0.53,
+      "plastic_impact": 10,
+      "ecoscore": "C",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001340",
+      "name": "Lotus Sugar Cookies",
+      "brand": "Lotus",
+      "category": "biscuits",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001341",
+      "name": "Jolly Rancher Sour Candies",
+      "brand": "Jolly Rancher",
+      "category": "candy",
+      "carbon_footprint": 0.48,
+      "plastic_impact": 5,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001342",
+      "name": "Barilla Rigatoni",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 6,
+      "ecoscore": "B",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001343",
+      "name": "Hershey Jelly Beans",
+      "brand": "Hershey",
+      "category": "candy",
+      "carbon_footprint": 0.32,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "glass"
+    },
+    {
+      "barcode": "5000000001344",
+      "name": "Barilla Ravioli",
+      "brand": "Barilla",
+      "category": "pasta",
+      "carbon_footprint": 0.41,
+      "plastic_impact": 3,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001345",
+      "name": "Mars White Chocolate",
+      "brand": "Mars",
+      "category": "chocolate",
+      "carbon_footprint": 0.87,
+      "plastic_impact": 6,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001346",
+      "name": "Fage Drinking Yogurt",
+      "brand": "Fage",
+      "category": "dairy",
+      "carbon_footprint": 0.73,
+      "plastic_impact": 9,
+      "ecoscore": "D",
+      "packaging_type": "plastic"
+    },
+    {
+      "barcode": "5000000001347",
+      "name": "Barilla Hoisin Sauce",
+      "brand": "Barilla",
+      "category": "sauces",
+      "carbon_footprint": 0.39,
+      "plastic_impact": 16,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001348",
+      "name": "Kinder Sour Candies",
+      "brand": "Kinder",
+      "category": "candy",
+      "carbon_footprint": 0.34,
+      "plastic_impact": 8,
+      "ecoscore": "B",
+      "packaging_type": "cardboard"
+    },
+    {
+      "barcode": "5000000001349",
+      "name": "Danone Butter",
+      "brand": "Danone",
+      "category": "dairy",
+      "carbon_footprint": 0.68,
+      "plastic_impact": 5,
+      "ecoscore": "C",
+      "packaging_type": "metal"
+    }
+  ]
+}

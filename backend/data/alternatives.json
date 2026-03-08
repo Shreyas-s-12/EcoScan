@@ -1,0 +1,137 @@
+{
+  "alternatives": {
+    "beverages": [
+      {
+        "product_id": "alt_coke_zero",
+        "product_name": "Coca-Cola Zero Sugar",
+        "brand": "Coca-Cola",
+        "eco_score": "B",
+        "carbon_footprint": 0.65,
+        "plastic_impact": 20,
+        "image_url": "https://images.openfoodfacts.org/products/5000112546413/front_en.400.400.jpg"
+      },
+      {
+        "product_id": "alt_water_bottle",
+        "product_name": "Evian Natural Mineral Water",
+        "brand": "Evian",
+        "eco_score": "B",
+        "carbon_footprint": 0.55,
+        "plastic_impact": 15,
+        "image_url": "https://images.openfoodfacts.org/products/3068320113441/front_en.400.400.jpg"
+      },
+      {
+        "product_id": "alt_tea_home",
+        "product_name": "Homemade Iced Tea",
+        "brand": "DIY",
+        "eco_score": "A",
+        "carbon_footprint": 0.1,
+        "plastic_impact": 0,
+        "image_url": null
+      }
+    ],
+    "snacks": [
+      {
+        "product_id": "alt_fruit",
+        "product_name": "Fresh Fruit",
+        "brand": "Local Market",
+        "eco_score": "A",
+        "carbon_footprint": 0.3,
+        "plastic_impact": 0,
+        "image_url": "https://images.openfoodfacts.org/products/20105919/front_en.400.400.jpg"
+      },
+      {
+        "product_id": "alt_nuts",
+        "product_name": "Raw Nuts Mix",
+        "brand": "Natural",
+        "eco_score": "A",
+        "carbon_footprint": 0.4,
+        "plastic_impact": 5,
+        "image_url": "https://images.openfoodfacts.org/products/7613034620334/front_en.400.400.jpg"
+      }
+    ],
+    "dairy": [
+      {
+        "product_id": "alt_oat_milk",
+        "product_name": "Oat Milk",
+        "brand": "Oatly",
+        "eco_score": "A",
+        "carbon_footprint": 0.9,
+        "plastic_impact": 6,
+        "image_url": "https://images.openfoodfacts.org/products/7394376617613/front_en.400.400.jpg"
+      },
+      {
+        "product_id": "alt_almond_milk",
+        "product_name": "Almond Milk",
+        "brand": "Almond Breeze",
+        "eco_score": "B",
+        "carbon_footprint": 1.2,
+        "plastic_impact": 6,
+        "image_url": "https://images.openfoodfacts.org/products/0787626580709/front_en.400.400.jpg"
+      }
+    ],
+    "meat": [
+      {
+        "product_id": "alt_plant_burger",
+        "product_name": "Plant-Based Burger",
+        "brand": "Beyond Meat",
+        "eco_score": "B",
+        "carbon_footprint": 2.5,
+        "plastic_impact": 8,
+        "image_url": "https://images.openfoodfacts.org/products/00192345678901/front_en.400.400.jpg"
+      },
+      {
+        "product_id": "alt_beans",
+        "product_name": "Canned Black Beans",
+        "brand": "Generic",
+        "eco_score": "A",
+        "carbon_footprint": 0.8,
+        "plastic_impact": 0,
+        "image_url": "https://images.openfoodfacts.org/products/0012345678905/front_en.400.400.jpg"
+      }
+    ],
+    "frozen": [
+      {
+        "product_id": "alt_fresh_veg",
+        "product_name": "Fresh Vegetables",
+        "brand": "Local Market",
+        "eco_score": "A",
+        "carbon_footprint": 0.5,
+        "plastic_impact": 2,
+        "image_url": "https://images.openfoodfacts.org/products/20108561/front_en.400.400.jpg"
+      }
+    ],
+    "grains": [
+      {
+        "product_id": "alt_bulk_grains",
+        "product_name": "Bulk Grains",
+        "brand": "Bulk Store",
+        "eco_score": "A",
+        "carbon_footprint": 0.6,
+        "plastic_impact": 0,
+        "image_url": null
+      }
+    ],
+    "condiments": [
+      {
+        "product_id": "alt_glass_jar",
+        "product_name": "Glass Jar Sauce",
+        "brand": "Organic",
+        "eco_score": "B",
+        "carbon_footprint": 1.2,
+        "plastic_impact": 0,
+        "image_url": "https://images.openfoodfacts.org/products/0078000083414/front_en.400.400.jpg"
+      }
+    ],
+    "fruits_vegetables": [
+      {
+        "product_id": "alt_local_produce",
+        "product_name": "Local Farm Produce",
+        "brand": "Farmers Market",
+        "eco_score": "A",
+        "carbon_footprint": 0.2,
+        "plastic_impact": 0,
+        "image_url": null
+      }
+    ]
+  }
+}

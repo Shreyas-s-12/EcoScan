@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22C55E;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #04190c;
+}
+
+/* Eco Score Nutrition Label Style */
+.eco-label {
+  background: white;
+  border: 2px solid #1f2937;
+  padding: 1rem;
+  font-family: 'Inter', sans-serif;
+}
+
+.eco-label .grade {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1;
+}
+
+.eco-label .divider {
+  border-bottom: 8px solid #1f2937;
+  margin: 0.5rem 0;
+}
+
+.eco-label .medium-divider {
+  border-bottom: 4px solid #1f2937;
+  margin: 0.25rem 0;
+}
+
+/* Scanner overlay */
+.scanner-overlay {
+  position: relative;
+}
+
+.scanner-overlay::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 200px;
+  height: 200px;
+  border: 2px solid #22C55E;
+  border-radius: 12px;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.5);
+}
+
+/* Carbon meter gradient */
+.carbon-meter {
+  background: linear-gradient(90deg, 
+    #22C55E 0%, 
+    #b4cc16 25%, 
+    #F59E0B 50%, 
+    #EF4444 100%
+  );
+}
+
+/* Animation delays for staggered effects */
+.stagger-1 { animation-delay: 0.1s; }
+.stagger-2 { animation-delay: 0.2s; }
+.stagger-3 { animation-delay: 0.3s; }
+.stagger-4 { animation-delay: 0.4s; }
+.stagger-5 { animation-delay: 0.5s; }
